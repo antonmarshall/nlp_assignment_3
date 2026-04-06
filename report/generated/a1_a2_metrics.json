@@ -1,0 +1,11 @@
+{
+  "comment": "Fill dev/test from your ag-news-baselines runs (main.py + train_lstm_pretrained.py). Same CSV splits as prepare_data.py.",
+  "a1_linear_svm": {
+    "dev": {"accuracy": null, "macro_f1": null},
+    "test": {"accuracy": null, "macro_f1": null}
+  },
+  "a2_bilstm_pretrained": {
+    "dev": {"accuracy": null, "macro_f1": null},
+    "test": {"accuracy": 0.9222, "macro_f1": null}
+  }
+}

@@ -1,0 +1,14 @@
+# Install PyTorch CPU build first (Windows):
+#   pip install torch==2.4.1+cpu --index-url https://download.pytorch.org/whl/cpu
+torch>=2.4.0
+transformers>=4.46
+datasets>=3.0
+accelerate>=0.27.0
+scikit-learn>=1.3.0
+numpy>=1.26.0,<3.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+# Optional; some community models’ fast tokenizers may need these
+protobuf>=4.21.0,<6
+sentencepiece>=0.1.99

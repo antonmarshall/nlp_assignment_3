@@ -1,0 +1,52 @@
+{
+  "model": "distilbert-base-uncased",
+  "seed": 42,
+  "max_length": 96,
+  "lr": 2e-05,
+  "train_batch": 32,
+  "epochs": null,
+  "max_steps": 200,
+  "train_rows_used": 4096,
+  "quick_cpu_preset": true,
+  "tiny_preset": false,
+  "final_metrics_subsampled": false,
+  "final_metrics_cap": null,
+  "dev_rows_in_reported_metrics": 12000,
+  "test_rows_in_reported_metrics": 7600,
+  "dev": {
+    "accuracy": 0.90125,
+    "macro_f1": 0.9010606715997009,
+    "split": "dev"
+  },
+  "test": {
+    "accuracy": 0.8988157894736842,
+    "macro_f1": 0.8986764904997292,
+    "split": "test"
+  },
+  "confusion_matrix_test": [
+    [
+      1664,
+      65,
+      118,
+      53
+    ],
+    [
+      15,
+      1869,
+      10,
+      6
+    ],
+    [
+      60,
+      19,
+      1620,
+      201
+    ],
+    [
+      46,
+      9,
+      167,
+      1678
+    ]
+  ]
+}

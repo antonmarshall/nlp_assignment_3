@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "dev_fraction": 0.1,
+  "train_size": 108000,
+  "dev_size": 12000,
+  "test_size": 7600,
+  "label_names": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "train_label_counts": {
+    "World": 27000,
+    "Sports": 27000,
+    "Business": 27000,
+    "Sci/Tech": 27000
+  },
+  "dev_label_counts": {
+    "World": 3000,
+    "Sports": 3000,
+    "Business": 3000,
+    "Sci/Tech": 3000
+  },
+  "test_label_counts": {
+    "World": 1900,
+    "Sports": 1900,
+    "Business": 1900,
+    "Sci/Tech": 1900
+  }
+}

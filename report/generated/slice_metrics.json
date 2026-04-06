@@ -1,0 +1,47 @@
+{
+  "baseline_test_roberta": {
+    "accuracy": 0.8982894736842105,
+    "macro_f1": 0.8981605277602698
+  },
+  "keyword_masking": {
+    "keywords": [
+      "ibm",
+      "microsoft",
+      "google",
+      "apple",
+      "company",
+      "corp",
+      "inc",
+      "stock",
+      "nba",
+      "nfl"
+    ],
+    "mask_token": "[MASK]",
+    "metrics": {
+      "accuracy": 0.8948684210526315,
+      "macro_f1": 0.8946849934898913
+    },
+    "delta_accuracy": 0.0034210526315789913,
+    "delta_macro_f1": 0.0034755342703784997
+  },
+  "length_buckets": [
+    {
+      "bucket": "0\u201320 words",
+      "n": 154,
+      "accuracy": 0.8051948051948052,
+      "macro_f1": 0.7295489836250706
+    },
+    {
+      "bucket": "20\u201350 words",
+      "n": 6842,
+      "accuracy": 0.9028061970184157,
+      "macro_f1": 0.9025616103745859
+    },
+    {
+      "bucket": "50\u2013inf words",
+      "n": 604,
+      "accuracy": 0.8708609271523179,
+      "macro_f1": 0.8637700522684996
+    }
+  ]
+}
